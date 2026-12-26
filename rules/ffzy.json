@@ -1,0 +1,11 @@
+{
+  "format": "kumo-rule@1",
+  "id": "ffzy",
+  "name": "非凡资源",
+  "version": "1.0.0",
+  "category": "mixed",
+  "description": "非凡资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+  "homepage": "https://api.ffzyapi.com/",
+  "engine": "maccms",
+  "api": "https://api.ffzyapi.com/api.php/provide/vod/"
+}

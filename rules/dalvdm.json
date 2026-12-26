@@ -1,0 +1,41 @@
+{
+  "format": "kumo-rule@1",
+  "id": "dalvdm",
+  "name": "dalvdm",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "dalvdm 动漫站点；站点当前启用 Cloudflare 校验，规则保留但其元数据与播放都需要浏览器会话。",
+  "homepage": "https://www.sbdl.cc/",
+  "access": "browser",
+  "playback": {
+    "mode": "browser"
+  },
+  "engine": "json",
+  "search": {
+    "request": {
+      "url": "https://www.sbdl.cc/index.php/ajax/suggest",
+      "query": {
+        "mid": "1",
+        "wd": "{q}"
+      }
+    },
+    "list": "$.list[*]",
+    "item": {
+      "title": "$.name",
+      "id": "$.id",
+      "poster": "$.pic"
+    }
+  },
+  "detail": {
+    "format": "html",
+    "request": {
+      "url": "https://www.sbdl.cc/index.php/vod/detail/id/{id}.html"
+    },
+    "groups": {
+      "list": "//div[starts-with(@id,'playlist')][contains(@class,'lists-box')]",
+      "episodes": ".//a[contains(@href,'/index.php/vod/play/')]",
+      "title": ".",
+      "url": "."
+    }
+  }
+}

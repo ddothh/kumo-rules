@@ -1,0 +1,57 @@
+{
+  "format": "kumo-rule@1",
+  "id": "girigirilove",
+  "name": "GiriGiriLove",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "GiriGiriLove 动漫，使用作品列表与详情接口，剧集提供可直连的 MP4 视频。",
+  "homepage": "https://ani.girigirilove.com/",
+  "playback": {
+    "mode": "direct"
+  },
+  "engine": "json",
+  "search": {
+    "request": {
+      "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list",
+      "query": {
+        "vod_name": "{q}",
+        "offset": "0",
+        "limit": "24"
+      }
+    },
+    "list": "$.info.rows[*]",
+    "item": {
+      "title": "$.vod_name",
+      "id": "$.vod_id",
+      "poster": "$.vod_pic",
+      "remarks": "$.vod_remarks",
+      "year": "$.vod_year"
+    }
+  },
+  "detail": {
+    "request": {
+      "url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail",
+      "query": {
+        "vod_id": "{id}"
+      }
+    },
+    "fields": {
+      "title": "$.info.vod_name",
+      "poster": "$.info.vod_pic",
+      "description": "$.info.vod_blurb",
+      "year": "$.info.vod_year",
+      "remarks": "$.info.vod_remarks",
+      "score": "$.info.vod_score",
+      "director": "$.info.vod_director",
+      "actors": "$.info.vod_actor",
+      "area": "$.info.vod_area",
+      "lang": "$.info.vod_lang",
+      "typeName": "$.info.vod_class"
+    },
+    "groups": {
+      "mode": "delimited",
+      "names": "$.info.vod_play_from",
+      "entries": "$.info.vod_play_url"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format": "kumo-rule@1",
+  "id": "7sefun",
+  "name": "七色番",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "七色番动漫，提供日本与国产动漫的站内搜索、详情和剧集线路。",
+  "homepage": "https://www.7sefun.top/",
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://www.7sefun.top/vodsearch/-------------.html",
+      "query": {
+        "wd": "{q}"
+      }
+    },
+    "list": "//div[contains(@class,'video') and contains(@class,'anim')]",
+    "item": {
+      "title": ".//div[contains(@class,'video-by')]",
+      "url": ".//a[contains(@class,'video-wrapper')]"
+    },
+    "meta": {
+      "poster": ".//img[contains(@class,'videoimg')]/@src",
+      "remarks": ".//div[contains(@class,'video-time')]"
+    }
+  },
+  "detail": {
+    "fields": {
+      "title": "//div[contains(@class,'video-p-name')]/text()[1]"
+    },
+    "groups": {
+      "list": "//div[contains(@class,'vod-play-list-container')]",
+      "name": "./preceding-sibling::div[contains(@class,'chat-header')][1]/span[contains(@class,'chat-stream-bfq')]",
+      "episodes": ".//a",
+      "title": ".",
+      "url": "."
+    }
+  },
+  "playback": {
+    "mode": "browser"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format": "kumo-rule@1",
+  "id": "fantuan",
+  "name": "Fantuan",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "Fantuan 动漫站点；页面启用了 Cloudflare 访问校验，目前仅保留浏览器访问的规则。",
+  "homepage": "https://acgfta.com/",
+  "access": "browser",
+  "playback": {
+    "mode": "browser"
+  },
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://acgfta.com/anime/search",
+      "query": {
+        "q": "{q}"
+      }
+    },
+    "list": "//div[contains(@class,'ft-poster')]",
+    "item": {
+      "title": ".//a",
+      "url": ".//a"
+    },
+    "meta": {
+      "poster": ".//img/@src"
+    }
+  },
+  "detail": {
+    "groups": {
+      "list": "//div[contains(@class,'ft-ep-pane')]",
+      "episodes": ".//a",
+      "title": ".",
+      "url": "."
+    }
+  }
+}

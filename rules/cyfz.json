@@ -1,0 +1,53 @@
+{
+  "format": "kumo-rule@1",
+  "id": "cyfz",
+  "name": "次元方舟",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "次元方舟动漫网，通过 JSON 搜索接口和动漫详情接口提供搜索与 HLS 剧集线路。",
+  "homepage": "https://www.cyfz.org/",
+  "engine": "json",
+  "search": {
+    "request": {
+      "url": "https://www.cyfz.org/index.php/ajax/suggest",
+      "query": {
+        "mid": "1",
+        "wd": "{q}",
+        "limit": "30"
+      }
+    },
+    "list": "$.list[*]",
+    "item": {
+      "title": "$.name",
+      "id": "$.id",
+      "poster": "$.pic",
+      "remarks": "$.note",
+      "year": "$.year"
+    }
+  },
+  "detail": {
+    "request": {
+      "url": "https://www.cyfz.org/api.php/app/video_detail",
+      "query": {
+        "id": "{id}"
+      }
+    },
+    "fields": {
+      "title": "$.data.vod_name",
+      "poster": "$.data.vod_pic",
+      "description": "$.data.vod_content",
+      "year": "$.data.vod_year",
+      "remarks": "$.data.vod_remarks",
+      "score": "$.data.vod_score",
+      "director": "$.data.vod_director",
+      "actors": "$.data.vod_actor",
+      "area": "$.data.vod_area",
+      "lang": "$.data.vod_lang"
+    },
+    "groups": {
+      "mode": "delimited",
+      "names": "$.data.vod_play_from",
+      "entries": "$.data.vod_play_url"
+    }
+  }
+}

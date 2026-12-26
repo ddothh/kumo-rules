@@ -1,0 +1,9 @@
+{
+  "name": "kumo-rules",
+  "version": "2026.12.26",
+  "private": true,
+  "description": "Kumo 的站点规则仓库：一条规则对应一个资源站点。",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}

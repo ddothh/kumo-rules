@@ -1,0 +1,38 @@
+{
+  "format": "kumo-rule@1",
+  "id": "xzh",
+  "name": "星之海动漫",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "星之海动漫，提供站内动漫搜索、详情和分组播放线路。",
+  "homepage": "https://xzhacg.com/",
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://xzhacg.com/search/{q}/"
+    },
+    "list": "//div[contains(@class,'uk-animation-slide-bottom-small')]",
+    "item": {
+      "title": ".//h3",
+      "url": ".//a[contains(@class,'video-post')]"
+    },
+    "meta": {
+      "poster": ".//div[contains(@class,'media-content')]/@data-xurl",
+      "remarks": ".//span[contains(@class,'cms-ep-badge')]"
+    }
+  },
+  "detail": {
+    "groups": {
+      "list": "//ul[@id='ze-source-switcher']//div[contains(@class,'episode-grid')]",
+      "name": "../../preceding-sibling::div[contains(@class,'ze-resolve-bar')]//button[1]",
+      "jsonEpisodes": {
+        "attribute": "./@data-episodes",
+        "title": "$.name",
+        "url": "$.url"
+      }
+    }
+  },
+  "playback": {
+    "mode": "browser"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "format": "kumo-rule@1",
+  "id": "mutefun",
+  "name": "MuteFun动漫",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "MuteFun 动漫；站点搜索目前触发人机校验，规则仅保留浏览器访问说明。",
+  "homepage": "https://www.mutedm.com/",
+  "access": "browser",
+  "playback": {
+    "mode": "browser"
+  },
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://www.mutedm.com/search",
+      "query": {
+        "q": "{q}"
+      }
+    },
+    "list": "//section[contains(@class,'search-results-section')]//a[contains(@class,'video-card')]",
+    "item": {
+      "title": ".//span[contains(@class,'video-card-title')]",
+      "url": "."
+    },
+    "meta": {
+      "poster": ".//img/@src"
+    }
+  },
+  "detail": {
+    "groups": {
+      "list": "//div[contains(@class,'episode-panel')]//div[contains(@class,'episode-list')]",
+      "episodes": ".//a",
+      "title": ".",
+      "url": "."
+    }
+  }
+}

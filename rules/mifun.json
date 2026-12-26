@@ -1,0 +1,42 @@
+{
+  "format": "kumo-rule@1",
+  "id": "mifun",
+  "name": "MiFun",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "MiFun 动漫，通过站内搜索和播放分组获取动漫资料与剧集地址。",
+  "homepage": "https://ios.mifun.org/",
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://ios.mifun.org/vodsearch/",
+      "query": {
+        "wd": "{q}"
+      }
+    },
+    "list": "//*[contains(@class,'hl-item-wrap')]",
+    "item": {
+      "title": ".//*[contains(@class,'hl-item-title')]/a",
+      "url": ".//*[contains(@class,'hl-item-title')]/a"
+    },
+    "meta": {
+      "poster": ".//*[contains(@class,'hl-item-pic')]//a/@data-original",
+      "remarks": ".//span[contains(@class,'remarks')]",
+      "score": ".//span[contains(@class,'score')]"
+    }
+  },
+  "detail": {
+    "fields": {
+      "title": "//h2[contains(@class,'hl-dc-title')]"
+    },
+    "groups": {
+      "list": "//*[contains(@class,'hl-tabs-box')]//*[contains(@class,'hl-list-wrap')]",
+      "episodes": ".//a[contains(@href,'/vodplay/')]",
+      "title": ".",
+      "url": "."
+    }
+  },
+  "playback": {
+    "mode": "browser"
+  }
+}

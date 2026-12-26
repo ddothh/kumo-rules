@@ -1,0 +1,41 @@
+{
+  "format": "kumo-rule@1",
+  "id": "dm84",
+  "name": "动漫巴士",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "动漫巴士，提供动漫搜索、作品资料和播放线路。",
+  "homepage": "https://dm84.top/",
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://dm84.top/s----------.html",
+      "query": {
+        "wd": "{q}"
+      }
+    },
+    "list": "//ul[contains(@class,'v_list')]/li",
+    "item": {
+      "title": ".//a[@class='title']",
+      "url": ".//a[@class='title']"
+    },
+    "meta": {
+      "poster": ".//div[contains(@class,'item')]/a[contains(@class,'cover')]/@data-bg",
+      "remarks": ".//span[@class='desc']"
+    }
+  },
+  "detail": {
+    "fields": {
+      "title": "//h1[contains(@class,'v_title')]"
+    },
+    "groups": {
+      "list": "//div[@id='play_list']/ul[contains(@class,'play_list')]",
+      "episodes": ".//a",
+      "title": ".",
+      "url": "."
+    }
+  },
+  "playback": {
+    "mode": "browser"
+  }
+}

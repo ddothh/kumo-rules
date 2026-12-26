@@ -1,0 +1,61 @@
+{
+  "format": "kumo-rule@1",
+  "id": "lzizy",
+  "name": "量子资源网",
+  "version": "1.0.0",
+  "category": "mixed",
+  "description": "量子资源网 MacCMS 接口，搜索结果与详情均来自站点的 JSON 接口，线路地址可跟随跳转到 HLS 清单。",
+  "homepage": "https://lzizy.net/",
+  "headers": {
+    "Accept": "application/json",
+    "Referer": "https://lzizy.net/"
+  },
+  "engine": "json",
+  "search": {
+    "request": {
+      "url": "https://lzizy.net/api.php/provide/vod/",
+      "method": "GET",
+      "query": {
+        "ac": "list",
+        "wd": "\"{q}\""
+      }
+    },
+    "list": "$.list[*]",
+    "item": {
+      "title": "$.vod_name",
+      "id": "$.vod_id",
+      "poster": "$.vod_pic",
+      "remarks": "$.vod_remarks",
+      "year": "$.vod_year",
+      "typeName": "$.type_name"
+    }
+  },
+  "detail": {
+    "request": {
+      "url": "https://lzizy.net/api.php/provide/vod/",
+      "method": "GET",
+      "query": {
+        "ac": "detail",
+        "ids": "{id}"
+      }
+    },
+    "fields": {
+      "title": "$.list[0].vod_name",
+      "poster": "$.list[0].vod_pic",
+      "description": "$.list[0].vod_content",
+      "year": "$.list[0].vod_year",
+      "typeName": "$.list[0].type_name",
+      "remarks": "$.list[0].vod_remarks",
+      "score": "$.list[0].vod_score",
+      "director": "$.list[0].vod_director",
+      "actors": "$.list[0].vod_actor",
+      "area": "$.list[0].vod_area",
+      "lang": "$.list[0].vod_lang"
+    },
+    "groups": {
+      "mode": "delimited",
+      "names": "$.list[0].vod_play_from",
+      "entries": "$.list[0].vod_play_url"
+    }
+  }
+}

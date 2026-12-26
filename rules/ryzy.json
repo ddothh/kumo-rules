@@ -1,0 +1,11 @@
+{
+  "format": "kumo-rule@1",
+  "id": "ryzy",
+  "name": "如意资源",
+  "version": "1.0.0",
+  "category": "mixed",
+  "description": "如意资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+  "homepage": "https://cj.rycjapi.com/",
+  "engine": "maccms",
+  "api": "https://cj.rycjapi.com/api.php/provide/vod/"
+}

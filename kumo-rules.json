@@ -1,0 +1,238 @@
+{
+  "format": "kumo-rule-index@1",
+  "name": "Kumo 官方规则仓库",
+  "version": "2026.12.26",
+  "updatedAt": "2026-12-26T19:00:00+08:00",
+  "description": "Kumo 影视播放器的站点规则集合。每条规则独立描述一个资源站点，安装后可搜索、查看详情并尝试播放。",
+  "rules": [
+    {
+      "id": "bfzy",
+      "name": "暴风资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "暴风资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://bfzyapi.com/",
+      "file": "rules/bfzy.json"
+    },
+    {
+      "id": "ryzy",
+      "name": "如意资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "如意资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://cj.rycjapi.com/",
+      "file": "rules/ryzy.json"
+    },
+    {
+      "id": "qyzy",
+      "name": "奇异资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "奇异资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://iqiyizyapi.com/",
+      "file": "rules/qyzy.json"
+    },
+    {
+      "id": "ttzy",
+      "name": "天堂资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "天堂资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://caiji.dyttzyapi.com/",
+      "file": "rules/ttzy.json"
+    },
+    {
+      "id": "ffzy",
+      "name": "非凡资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "非凡资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://api.ffzyapi.com/",
+      "file": "rules/ffzy.json"
+    },
+    {
+      "id": "ikun",
+      "name": "ikun资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "ikun 资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://ikunzyapi.com/",
+      "file": "rules/ikun.json"
+    },
+    {
+      "id": "lzzy",
+      "name": "量子资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "量子资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://lzzyapi.com/",
+      "file": "rules/lzzy.json"
+    },
+    {
+      "id": "tpzy",
+      "name": "淘片资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "淘片资源公开 MacCMS JSON 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://taopianapi.com/",
+      "file": "rules/tpzy.json"
+    },
+    {
+      "id": "gszy",
+      "name": "光速资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "光速资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://api.guangsuapi.com/",
+      "file": "rules/gszy.json"
+    },
+    {
+      "id": "hnzy",
+      "name": "红牛资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "红牛资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://www.hongniuzy2.com/",
+      "file": "rules/hnzy.json"
+    },
+    {
+      "id": "xgzy",
+      "name": "西瓜资源",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "西瓜资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+      "homepage": "https://caiji.xgzyapi.com/",
+      "file": "rules/xgzy.json"
+    },
+    {
+      "id": "7sefun",
+      "name": "七色番",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "七色番动漫，提供日本与国产动漫的站内搜索、详情和剧集线路。",
+      "homepage": "https://www.7sefun.top/",
+      "file": "rules/7sefun.json"
+    },
+    {
+      "id": "age",
+      "name": "AGE动漫",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "AGE动漫，提供动漫搜索、作品资料和按线路分组的剧集列表。",
+      "homepage": "https://www.agedm.io/",
+      "file": "rules/age.json"
+    },
+    {
+      "id": "dm84",
+      "name": "动漫巴士",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "动漫巴士，提供动漫搜索、作品资料和播放线路。",
+      "homepage": "https://dm84.top/",
+      "file": "rules/dm84.json"
+    },
+    {
+      "id": "fantuan",
+      "name": "Fantuan",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "Fantuan 动漫站点；页面启用了 Cloudflare 访问校验，目前仅保留浏览器访问的规则。",
+      "homepage": "https://acgfta.com/",
+      "access": "browser",
+      "file": "rules/fantuan.json"
+    },
+    {
+      "id": "lmm",
+      "name": "路漫漫",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "路漫漫在线动漫；搜索页面目前要求浏览器验证，仅保留站点访问规则。",
+      "homepage": "https://www.lmm21.com/",
+      "access": "browser",
+      "file": "rules/lmm.json"
+    },
+    {
+      "id": "cyfz",
+      "name": "次元方舟",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "次元方舟动漫网，通过 JSON 搜索接口和动漫详情接口提供搜索与 HLS 剧集线路。",
+      "homepage": "https://www.cyfz.org/",
+      "file": "rules/cyfz.json"
+    },
+    {
+      "id": "dalvdm",
+      "name": "dalvdm",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "dalvdm 动漫站点；站点当前启用 Cloudflare 校验，规则保留但其元数据与播放都需要浏览器会话。",
+      "homepage": "https://www.sbdl.cc/",
+      "access": "browser",
+      "file": "rules/dalvdm.json"
+    },
+    {
+      "id": "girigirilove",
+      "name": "GiriGiriLove",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "GiriGiriLove 动漫，使用作品列表与详情接口，剧集提供可直连的 MP4 视频。",
+      "homepage": "https://ani.girigirilove.com/",
+      "file": "rules/girigirilove.json"
+    },
+    {
+      "id": "lzizy",
+      "name": "量子资源网",
+      "version": "1.0.0",
+      "category": "mixed",
+      "description": "量子资源网 MacCMS 接口，搜索结果与详情均来自站点的 JSON 接口，线路地址可跟随跳转到 HLS 清单。",
+      "homepage": "https://lzizy.net/",
+      "file": "rules/lzizy.json"
+    },
+    {
+      "id": "mifun",
+      "name": "MiFun",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "MiFun 动漫，通过站内搜索和播放分组获取动漫资料与剧集地址。",
+      "homepage": "https://ios.mifun.org/",
+      "file": "rules/mifun.json"
+    },
+    {
+      "id": "moonci",
+      "name": "月之祠",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "月之祠动漫，使用 JSON 搜索和 HTML 作品页；播放器需要在浏览器中执行，应用内仅展示元数据与剧集列表。",
+      "homepage": "https://www.moonci.com/",
+      "file": "rules/moonci.json"
+    },
+    {
+      "id": "mutefun",
+      "name": "MuteFun动漫",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "MuteFun 动漫；站点搜索目前触发人机校验，规则仅保留浏览器访问说明。",
+      "homepage": "https://www.mutedm.com/",
+      "access": "browser",
+      "file": "rules/mutefun.json"
+    },
+    {
+      "id": "xzh",
+      "name": "星之海动漫",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "星之海动漫，提供站内动漫搜索、详情和分组播放线路。",
+      "homepage": "https://xzhacg.com/",
+      "file": "rules/xzh.json"
+    },
+    {
+      "id": "zakoway",
+      "name": "扎口动漫",
+      "version": "1.0.0",
+      "category": "anime",
+      "description": "扎口动漫，通过公开 API 搜索作品与分集；播放页面由浏览器脚本渲染，应用内仅展示元数据与分集列表。",
+      "homepage": "https://zakoway.com/",
+      "file": "rules/zakoway.json"
+    }
+  ]
+}

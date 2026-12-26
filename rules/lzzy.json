@@ -1,0 +1,11 @@
+{
+  "format": "kumo-rule@1",
+  "id": "lzzy",
+  "name": "量子资源",
+  "version": "1.0.0",
+  "category": "mixed",
+  "description": "量子资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+  "homepage": "https://lzzyapi.com/",
+  "engine": "maccms",
+  "api": "https://lzzyapi.com/api.php/provide/vod/"
+}

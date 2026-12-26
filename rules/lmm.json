@@ -1,0 +1,38 @@
+{
+  "format": "kumo-rule@1",
+  "id": "lmm",
+  "name": "路漫漫",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "路漫漫在线动漫；搜索页面目前要求浏览器验证，仅保留站点访问规则。",
+  "homepage": "https://www.lmm21.com/",
+  "access": "browser",
+  "playback": {
+    "mode": "browser"
+  },
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://www.lmm21.com/vod/search.html",
+      "query": {
+        "wd": "{q}"
+      }
+    },
+    "list": "//div[@id='mdym']/div",
+    "item": {
+      "title": ".//h6[@class='title']/a",
+      "url": ".//h6[@class='title']/a"
+    },
+    "meta": {
+      "poster": ".//img/@data-original"
+    }
+  },
+  "detail": {
+    "groups": {
+      "list": "//div[contains(@class,'module-player-list')]",
+      "episodes": ".//div[@class='scroll-content']/a",
+      "title": ".",
+      "url": "."
+    }
+  }
+}

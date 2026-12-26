@@ -1,0 +1,11 @@
+{
+  "format": "kumo-rule@1",
+  "id": "bfzy",
+  "name": "暴风资源",
+  "version": "1.0.0",
+  "category": "mixed",
+  "description": "暴风资源公开 MacCMS 采集源，聚合电影、剧集、综艺与动漫。",
+  "homepage": "https://bfzyapi.com/",
+  "engine": "maccms",
+  "api": "https://bfzyapi.com/api.php/provide/vod/"
+}

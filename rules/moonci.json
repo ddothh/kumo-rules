@@ -1,0 +1,43 @@
+{
+  "format": "kumo-rule@1",
+  "id": "moonci",
+  "name": "月之祠",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "月之祠动漫，使用 JSON 搜索和 HTML 作品页；播放器需要在浏览器中执行，应用内仅展示元数据与剧集列表。",
+  "homepage": "https://www.moonci.com/",
+  "playback": {
+    "mode": "browser"
+  },
+  "engine": "json",
+  "search": {
+    "request": {
+      "url": "https://www.moonci.com/index.php/ajax/suggest",
+      "query": {
+        "mid": "1",
+        "wd": "{q}"
+      }
+    },
+    "list": "$.list[*]",
+    "item": {
+      "title": "$.name",
+      "id": "$.id",
+      "poster": "$.pic"
+    }
+  },
+  "detail": {
+    "format": "html",
+    "request": {
+      "url": "https://www.moonci.com/anime/{id}.html"
+    },
+    "fields": {
+      "title": "//h2[contains(@class,'hl-dc-title')]"
+    },
+    "groups": {
+      "list": "//div[contains(@class,'hl-play-source')]//ul[contains(@class,'hl-plays-list')]",
+      "episodes": ".//a[contains(@href,'/play/')]",
+      "title": ".",
+      "url": "."
+    }
+  }
+}

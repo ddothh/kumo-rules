@@ -1,0 +1,41 @@
+{
+  "format": "kumo-rule@1",
+  "id": "age",
+  "name": "AGE动漫",
+  "version": "1.0.0",
+  "category": "anime",
+  "description": "AGE动漫，提供动漫搜索、作品资料和按线路分组的剧集列表。",
+  "homepage": "https://www.agedm.io/",
+  "engine": "html",
+  "search": {
+    "request": {
+      "url": "https://www.agedm.io/search",
+      "query": {
+        "query": "{q}"
+      }
+    },
+    "list": "//div[contains(@class,'cata_video_item')]",
+    "item": {
+      "title": ".//h5[contains(@class,'card-title')]/a",
+      "url": ".//h5[contains(@class,'card-title')]/a"
+    },
+    "meta": {
+      "poster": ".//img[contains(@class,'video_thumbs')]/@data-original",
+      "remarks": ".//span[contains(@class,'video_play_status')]"
+    }
+  },
+  "detail": {
+    "fields": {
+      "title": "//h2[contains(@class,'video_detail_title')]"
+    },
+    "groups": {
+      "list": "//ul[contains(@class,'video_detail_episode')]",
+      "episodes": ".//a",
+      "title": ".",
+      "url": "."
+    }
+  },
+  "playback": {
+    "mode": "browser"
+  }
+}
